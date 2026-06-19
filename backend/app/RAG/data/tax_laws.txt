@@ -1,0 +1,118 @@
+====================================================================
+SECTION 1: INCOME TAX REGIMES COMPARISON OVERVIEW (FY 2025-26 / AY 2026-27)
+====================================================================
+Taxpayers in India have two regimes available for the Financial Year 2025-26:
+1. New Tax Regime (Default Regime):
+   - Focuses on simplified lower slab rates but requires foregoing almost all exemptions and deductions.
+   - Standard Deduction of Rs. 75,000 is allowed for salaried individuals.
+   - Employer contribution to NPS is allowed under Section 80CCD(2) up to 14% of Basic Salary + DA.
+   - Rebate under Section 87A is available for taxable incomes up to Rs. 12,00,000 (tax becomes Nil).
+   - Marginal relief is available for incomes slightly exceeding Rs. 12,00,000.
+2. Old Tax Regime:
+   - Allows claiming a wide array of deductions (such as Section 80C, 80D, HRA exemption, Home Loan Interest).
+   - Standard Deduction of Rs. 50,000 is allowed for salaried individuals.
+   - Rebate under Section 87A is available for taxable incomes up to Rs. 5,00,000 (tax becomes Nil).
+   - Higher slab rates apply above Rs. 2.5 Lakhs.
+
+====================================================================
+SECTION 2: NEW TAX REGIME INCOME SLABS & CESS (FY 2025-26 / AY 2026-27)
+====================================================================
+Under the New Tax Regime, the income tax slabs are as follows:
+- Up to Rs. 4,00,000: NIL
+- Rs. 4,00,001 to Rs. 8,00,000: 5% of the amount exceeding Rs. 4,00,000
+- Rs. 8,00,001 to Rs. 12,00,000: Rs. 20,000 + 10% of the amount exceeding Rs. 8,00,000
+- Rs. 12,00,001 to Rs. 16,00,000: Rs. 60,000 + 15% of the amount exceeding Rs. 12,00,000
+- Rs. 16,00,001 to Rs. 20,00,000: Rs. 1,20,000 + 20% of the amount exceeding Rs. 16,00,000
+- Rs. 20,00,001 to Rs. 24,00,000: Rs. 2,00,000 + 25% of the amount exceeding Rs. 20,00,000
+- Above Rs. 24,00,000: Rs. 3,00,000 + 30% of the amount exceeding Rs. 24,00,000
+
+Section 87A Rebate:
+- A resident individual with taxable income not exceeding Rs. 12,00,000 is eligible for a rebate equal to 100% of the income tax payable, up to a maximum of Rs. 60,000.
+Marginal Relief:
+- Applicable if taxable income slightly exceeds Rs. 12,00,000. The net tax liability (before cess) is capped at the excess of income over Rs. 12,00,000. For example, if taxable income is Rs. 12,05,000, computed tax is Rs. 60,750, but marginal relief caps the tax at Rs. 5,000 (excess income).
+Cess:
+- Health and Education Cess of 4% is calculated on the net tax liability after rebate and marginal relief.
+
+====================================================================
+SECTION 3: OLD TAX REGIME INCOME SLABS & CESS (FY 2025-26 / AY 2026-27)
+====================================================================
+Under the Old Tax Regime, the income tax slabs for individuals below 60 years are:
+- Up to Rs. 2,50,000: NIL
+- Rs. 2,50,001 to Rs. 5,00,000: 5% of the amount exceeding Rs. 2,50,000
+- Rs. 5,00,001 to Rs. 10,00,000: Rs. 12,500 + 20% of the amount exceeding Rs. 5,00,000
+- Above Rs. 10,00,000: Rs. 1,12,500 + 30% of the amount exceeding Rs. 10,00,000
+
+Section 87A Rebate:
+- A resident individual with taxable income not exceeding Rs. 5,00,000 is eligible for a rebate of 100% of the tax payable, up to a maximum of Rs. 12,500.
+Cess:
+- Health and Education Cess of 4% is calculated on the net tax liability after rebate.
+
+====================================================================
+SECTION 4: DEDUCTION UNDER SECTION 80C (INVESTMENTS AND SAVINGS)
+====================================================================
+Section 80C offers a deduction of up to Rs. 1,50,000 per financial year for individuals opting for the Old Tax Regime. This deduction is NOT available under the New Tax Regime.
+Eligible investments and payments include:
+1. Public Provident Fund (PPF): Long-term tax-free savings with guaranteed interest.
+2. Employee Provident Fund (EPF): Employee contributions automatically deducted from salary.
+3. Equity Linked Savings Schemes (ELSS): Mutual funds with a 3-year lock-in period and potential high returns.
+4. Life Insurance Premium: Premiums paid for self, spouse, and children.
+5. Principal Repayment of Housing Loan: Paid to purchase or build a residential house property.
+6. Tuition Fees: Fees paid for the full-time education of up to two children in India.
+7. National Savings Certificate (NSC) & Tax Saving 5-Year Bank Fixed Deposits.
+8. Sukanya Samriddhi Yojana (SSY): Savings scheme for the girl child.
+9. Senior Citizens Savings Scheme (SCSS): High-yield savings for retirees.
+
+====================================================================
+SECTION 5: DEDUCTION UNDER SECTION 80D (HEALTH INSURANCE PREMIUMS)
+====================================================================
+Section 80D allows deduction of medical insurance premiums and preventive health check-up costs. This deduction is ONLY available in the Old Tax Regime.
+1. For Self, Spouse, and Dependent Children:
+   - Premium paid for health insurance up to Rs. 25,000.
+   - If the individual or spouse is a senior citizen (age 60 or above), the limit is increased to Rs. 50,000.
+2. For Parents:
+   - Premium paid for parents' health insurance up to Rs. 25,000.
+   - If parents are senior citizens (age 60 or above), the limit is increased to Rs. 50,000.
+3. Preventive Health Check-up:
+   - Up to Rs. 5,000 is allowed within the overall limit for preventive health check-up of self, family, or parents.
+4. Medical Expenditure for Senior Citizens:
+   - If senior citizens (self or parents) do not have health insurance, medical expenditure incurred on their health is deductible up to Rs. 50,000 per year.
+
+====================================================================
+SECTION 6: NPS DEDUCTIONS (SECTION 80CCD)
+====================================================================
+The National Pension System (NPS) offers multiple tax deductions:
+1. Section 80CCD(1): Employee voluntary contribution up to 10% of salary (basic + DA) or 20% of gross income. Included within the overall Section 80C limit of Rs. 1,50,000. (Old Regime only)
+2. Section 80CCD(1B): Additional deduction up to Rs. 50,000 for voluntary contributions. This is over and above the Rs. 1.5 Lakhs limit of Section 80C/80CCD(1). (Old Regime only)
+3. Section 80CCD(2): Employer's contribution to the employee's NPS account.
+   - Deductible under BOTH Old and New Tax Regimes.
+   - Maximum deduction allowed is up to 14% of the employee's salary (basic + DA). This is an excellent tax-saving avenue for high earners in the New Tax Regime.
+
+====================================================================
+SECTION 7: HOUSE RENT ALLOWANCE (HRA) EXEMPTION (SECTION 10(13A))
+====================================================================
+House Rent Allowance (HRA) received by salaried employees is partially exempt from tax under Section 10(13A). This exemption is ONLY available under the Old Tax Regime.
+The amount of exemption is the minimum of the following three values:
+1. Actual HRA received from the employer.
+2. Actual rent paid minus 10% of the basic salary (which includes basic pay + Dearness Allowance (DA)).
+3. Rent limits based on city:
+   - 50% of basic salary if the employee resides in a metro city (Delhi, Mumbai, Kolkata, or Chennai).
+   - 40% of basic salary if the employee resides in a non-metro city.
+
+Calculations example:
+If Basic Salary is Rs. 50,000/month, HRA received is Rs. 20,000/month, rent paid is Rs. 15,000/month in Delhi (metro):
+1. HRA received = Rs. 20,000
+2. Rent - 10% Basic = Rs. 15,000 - Rs. 5,000 = Rs. 10,000
+3. 50% of Basic = Rs. 25,000
+Exempt HRA = Rs. 10,000 per month. Taxable HRA = Rs. 10,000 per month.
+
+====================================================================
+SECTION 8: DEDUCTION ON HOME LOAN INTEREST (SECTION 24(B))
+====================================================================
+Deduction for interest paid on a home loan is available under Section 24(b). This deduction is ONLY available in the Old Tax Regime.
+1. Self-Occupied Property:
+   - Maximum deduction allowed is Rs. 2,00,000 per financial year on interest paid.
+   - The construction or purchase must be completed within 5 years from the end of the FY in which capital was borrowed.
+2. Let-Out / Rented Property:
+   - The entire interest paid on the home loan can be claimed as a deduction.
+   - However, the overall loss from house property that can be set off against other heads of income (like salary) is restricted to Rs. 2,00,000. Any remaining loss can be carried forward for up to 8 assessment years.
+Note: Principal repayment of the home loan is eligible for deduction under Section 80C up to Rs. 1.5 Lakhs (Old regime only).
